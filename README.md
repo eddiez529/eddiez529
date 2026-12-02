@@ -2,40 +2,38 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-I lead strategic planning, investment, and industry research at a large energy company. I also build and maintain long-running projects with coding agents.
+I lead strategic planning, investment, and industry research at a large energy company, and I build and maintain long-running projects with coding agents.
 
-I work mainly in Codex and Claude Code, and also use DeepSeek Harness and OpenCode. The same model can behave differently across harnesses, so I choose the pair for the task. For architecture work, I sometimes ask different frontier models to assess the same frontend and backend design independently, then compare their findings and proposals.
+Working on the same repositories over weeks—and switching across Codex, Claude Code, DeepSeek Harness, and OpenCode—made three everyday bottlenecks stand out: multi-session handoffs, keeping project knowledge usable, and Windows shell quirks. Because the same model behaves differently across harnesses, I pick the model-and-harness pair for the task; on architecture decisions, I sometimes ask different frontier models to review the same frontend and backend design independently, then compare what they catch and propose.
 
-I built two skills for this way of working.
+## Eddiez Skills
 
-## Work Charter
+These skills grew out of the work below. I wanted a better way to split work across agents, pick up a project weeks later, and get Windows commands right.
 
-Work Charter organizes development, review, and delivery across sessions. A single workstream has one owner from implementation through delivery. When several branches or features move in parallel, an orchestrator coordinates priorities, interface dependencies, and integration order. Each workstream advances in its own session.
+- **Work Charter** helps agents plan, hand off, review, and deliver work across sessions.
+- **Project Docs** gives the next session a place to find decisions, evidence, and what comes next.
+- **Use PowerShell Safely** helps agents run and troubleshoot Windows commands.
 
-[Work Charter](https://github.com/junwei529/work-charter)
+[Explore the Eddiez Skills collection](https://github.com/eddiez529/eddiez-skills)
 
-## Project Docs
+## My projects
 
-Project Docs keeps the information needed for a handoff in the repository. The project entry point links to current progress, key decisions, and verification records. At the end of a phase, I add verified procedures to the existing guides and update project rules once the changes are agreed. A new agent or harness can pick up from those documents.
+### Fantasy idle game
 
-[Project Docs](https://github.com/junwei529/manage-project-docs)
+I built a fantasy idle game around guild expeditions. Before a party sets out, you decide who goes, where they stand, and what gear they bring. The party fights on its own. When it returns, the battle report helps you decide whether to change the roster, the gear, or the formation for the next run.
 
-## Two private projects
+### Renewable energy investment software
 
-### Knowledge base
+I turned the assumptions and formulas in appraisal spreadsheets into an offline desktop tool for distributed solar, energy storage, and wind power projects. To see what a change in costs does to the return, I can adjust an assumption, rerun the same calculation, and check the exported Excel results against the original cases.
 
-Document parsing, policy material processing, and retrieval began as separate tools. The project later added charts for official statistics and a wiki. I wanted one workflow for importing scans, organizing policy materials, finding sources, and writing research notes in the wiki, with a dedicated entry point for statistics.
+### Local research knowledge base
 
-We aligned the entry points and interfaces first, then integrated the modules along real workflows while keeping them independently maintainable. During parallel development, an orchestrator coordinates which interfaces need to be settled first and when the branches can be tested together. When another harness picks up the project, the docs explain why we staged the integration, which part is working, and which module comes next.
+I turn scattered sources of varying reliability into a local knowledge base. I keep their provenance and distinguish supported claims from judgments that still need checking. The same knowledge can answer new questions with a trail back to the sources and become wiki pages on topics I’ve worked through.
 
 ### Stock research tools
 
-This project covers individual stock and portfolio analysis, backtesting, and recording and reviewing trading decisions. Development, data, and source research run in parallel sessions. An orchestrator coordinates the dependencies and deliverables for each phase.
+I built these tools so I could revisit a stock research conclusion and test it again. I can rerun a strategy backtest with the original market data and assumptions, then change one input to see whether the conclusion holds. I also use it to analyze stocks and portfolios and to record and review trading decisions.
 
-The project spans local environments and cloud servers. A handoff needs to identify the local development branch, the version running in the cloud, the data version used for the analysis, and the backup locations. For a backtest, that gives the next agent what it needs to reproduce the original run or test a newer version.
+## Archive
 
-## Other tools
-
-**Use PowerShell Safely** helps Codex run and troubleshoot Windows commands. It covers arguments, paths, encodings, and WSL, and checks process exit status and actual output. [Repository](https://github.com/junwei529/use-powershell-safely)
-
-**Work Charter for DeepSeek Harness · Inactive** adapts Work Charter 0.9.1 to native Teams in DeepSeek Harness `0.1.7-rc.2`. Development is paused. The source and pre-release are available for reference. [Repository](https://github.com/junwei529/work-charter-dsh) · [v0.2.0-alpha.1](https://github.com/junwei529/work-charter-dsh/releases/tag/v0.2.0-alpha.1)
+- **[Work Charter for DeepSeek Harness](https://github.com/eddiez529/work-charter-dsh) · Inactive** — Adapted Work Charter 0.9.1 to native Teams in DeepSeek Harness `0.1.7-rc.2`. Development is paused; the source and pre-release remain public for reference ([v0.2.0-alpha.1](https://github.com/eddiez529/work-charter-dsh/releases/tag/v0.2.0-alpha.1)).
