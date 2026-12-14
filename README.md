@@ -22,7 +22,7 @@ You can adopt the full stack or install individual Skills on their own. See [Mul
 
 These four ongoing projects provide different kinds of engineering complexity and serve as the live testbed for Multi-Harness:
 
-- **Integrated energy modelling software**: An offline multi-module desktop application grown from Excel investment models, covering solar, wind, storage, microgrids, district heating, and 96-interval day-ahead electricity market coupling—focused on cross-module consistency and policy-basis invalidation.
-- **Fantasy idle game**: A prototype with complex numerical systems, guild expeditions, class mechanics, and ancestry/equipment interactions—testing long-horizon architecture docs and tracking rejected design options.
 - **Local research knowledge base**: A local research and wiki system over policy texts, official commentary, and industry material—focused on source traceability, document version/effective-date checks, and reuse boundaries.
+- **Integrated energy modelling software**: An offline multi-module desktop application grown from Excel investment models, covering solar, wind, storage, microgrids, district heating, and 96-interval day-ahead electricity market coupling—focused on cross-module consistency and policy-basis invalidation.
 - **Equity research tooling**: A personal research stack covering strategy backtesting, portfolio tracking, trade-screenshot reconciliation, and decision reviews—focused on fault-tolerant reconciliation and reproducible analysis.
+- **Fantasy idle game**: A prototype with complex numerical systems, guild expeditions, class mechanics, and ancestry/equipment interactions—testing long-horizon architecture docs and tracking rejected design options.
