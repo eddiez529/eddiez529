@@ -1,39 +1,31 @@
 # Eddie
 
-**English** | [简体中文](README.zh-CN.md)
+**English** · [简体中文](README.zh-CN.md)
 
-I lead strategic planning, investment, and industry research at a large energy company, and I build and maintain long-running projects with coding agents.
-
-In investment analysis, I like to ask which assumptions a conclusion depends on and what would change my mind. Building software with agents brings up similar questions. Will the feature still work when it runs on schedule tomorrow? Can someone picking it up weeks later tell why we chose this approach?
+I lead strategic planning, investment and industry research at a large energy company. I write software in my spare time. Lately I've been working out how much energy a battery loses over a day, and what a four-armed ranger might do with the other two hands.
 
 ## [Multi-Harness](https://github.com/eddiez529/multi-harness)
 
-This repository collects the workflows, Skills and distribution tools I use on long-running projects.
+I use T3 Code to coordinate Codex and Antigravity. When a project runs for months, the last thing I want to do in a fresh session is go through all the options we painstakingly ruled out last time.
 
-Take a daily report. An agent can hand me a polished sample while the scheduled job is still broken. I now ask it to start from the usual trigger, trace the data and quality checks, and find out what the reader actually received.
+I started keeping a note of **why I passed on an idea**. It turned out to be particularly useful in game design. A mechanic that would burden every new player with another rule can make a great signature ability for one advanced class.
 
-I mostly use T3 Code to coordinate Codex and Antigravity. One agent handles a small fix. When an architectural choice is still open, I ask models from different families to propose solutions independently, then test both against the same counterexample. A handoff should preserve the decisions, failed attempts and open questions.
+Multi-Harness is where I keep the [working agreements](https://github.com/eddiez529/multi-harness/blob/main/docs/skills/work-charter-t3/README.md) and [documentation practices](https://github.com/eddiez529/multi-harness/blob/main/docs/skills/manage-project-docs/README.md) I reuse across projects, along with the tools that distribute instructions and Skills to each harness.
 
-Start with [a complete workflow](https://github.com/eddiez529/multi-harness/blob/main/docs/workflows/README.md) or pick a single Skill, such as [Project Knowledge & Docs](https://github.com/eddiez529/multi-harness/blob/main/docs/skills/manage-project-docs/README.md) or [Feishu Bot Messaging](https://github.com/eddiez529/multi-harness/blob/main/docs/skills/feishu-bot-messaging/README.md).
-
-## My projects
+## What I'm working on
 
 ### Fantasy idle game
 
-I built a fantasy idle game around guild expeditions. Before a party sets out, you decide who goes, where they stand, and what gear they bring. The party fights on its own. When it returns, the battle report helps you decide whether to change the roster, the gear, or the formation for the next run.
+You run a guild, equip a party, arrange the formation and send it on an expedition. The battle log informs the next outing. I'm reworking the classes in the prototype. A ranger can't make a follow-up attack while aiming. What about a four-armed ranger with two hands free? I've saved that idea to try when I work on how ancestry and equipment interact.
 
-### Renewable energy investment software
+### Energy project modelling
 
-I turned the assumptions and formulas in appraisal spreadsheets into an offline desktop tool for distributed solar, energy storage, and wind power projects. To see what a change in costs does to the return, I can adjust an assumption, rerun the same calculation, and check the exported Excel results against the original cases.
+A handful of investment spreadsheets grew into an offline desktop application now in internal testing. It covers solar, wind, storage, microgrids and heating. One recent test took a day-ahead schedule for February 29 from the electricity market module into the storage simulator. I independently recalculated charging, discharging, losses and remaining energy for all 96 intervals to see whether the two sides agreed.
 
-### Local research knowledge base
+### Local research library
 
-I turn scattered sources of varying reliability into a local knowledge base. I keep their provenance and distinguish supported claims from judgments that still need checking. The same knowledge can answer new questions with a trail back to the sources and become wiki pages on topics I’ve worked through.
+I read source material here, turn research topics into wiki pages and trace conclusions back to the original text. While checking policy documents, I found a reprint that matched all 43 articles of the official attachment. A single date field still wouldn't do. The document took effect six days after it was issued. I'm also looking at how reuse permissions differ for the original text, official commentary and Q&A material.
 
 ### Stock research tools
 
-I built these tools so I could revisit a stock research conclusion and test it again. I can rerun a strategy backtest with the original market data and assumptions, then change one input to see whether the conclusion holds. I also use it to analyze stocks and portfolios and to record and review trading decisions.
-
-## Archive
-
-- **[Work Charter for DeepSeek Harness](https://github.com/eddiez529/work-charter-dsh) · Inactive** — Adapted Work Charter 0.9.1 to native Teams in DeepSeek Harness `0.1.7-rc.2`. Development is paused. The source and pre-release remain public for reference ([v0.2.0-alpha.1](https://github.com/eddiez529/work-charter-dsh/releases/tag/v0.2.0-alpha.1)).
+What began as a backtester now tracks holdings, supports trade reviews and produces research reports. I'm designing a way to reconcile trades from overlapping screenshots. If the missing stretch contains a buy and a sale of the same quantity, the final position can match down to the last share with two trades missing. That's one of my test cases.
