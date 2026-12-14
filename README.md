@@ -4,17 +4,17 @@
 
 I lead strategic planning, investment, and industry research at a large energy company, and I build and maintain long-running projects with coding agents.
 
-Working on the same repositories over weeks—and switching across Codex, Claude Code, DeepSeek Harness, and OpenCode—made three everyday bottlenecks stand out: multi-session handoffs, keeping project knowledge usable, and Windows shell quirks. Because the same model behaves differently across harnesses, I pick the model-and-harness pair for the task; on architecture decisions, I sometimes ask different frontier models to review the same frontend and backend design independently, then compare what they catch and propose.
+In investment analysis, I like to ask which assumptions a conclusion depends on and what would change my mind. Building software with agents brings up similar questions. Will the feature still work when it runs on schedule tomorrow? Can someone picking it up weeks later tell why we chose this approach?
 
-## Eddiez Skills
+## [Multi-Harness](https://github.com/eddiez529/multi-harness)
 
-These skills grew out of the work below. I wanted a better way to split work across agents, pick up a project weeks later, and get Windows commands right.
+This repository collects the workflows, Skills and distribution tools I use on long-running projects.
 
-- **Work Charter** helps agents plan, hand off, review, and deliver work across sessions.
-- **Project Docs** gives the next session a place to find decisions, evidence, and what comes next.
-- **Use PowerShell Safely** helps agents run and troubleshoot Windows commands.
+Take a daily report. An agent can hand me a polished sample while the scheduled job is still broken. I now ask it to start from the usual trigger, trace the data and quality checks, and find out what the reader actually received.
 
-[Explore the Eddiez Skills collection](https://github.com/eddiez529/eddiez-skills)
+I mostly use T3 Code to coordinate Codex and Antigravity. One agent handles a small fix. When an architectural choice is still open, I ask models from different families to propose solutions independently, then test both against the same counterexample. A handoff should preserve the decisions, failed attempts and open questions.
+
+Start with [a complete workflow](https://github.com/eddiez529/multi-harness/blob/main/docs/workflows/README.md) or pick a single Skill, such as [Project Knowledge & Docs](https://github.com/eddiez529/multi-harness/blob/main/docs/skills/manage-project-docs/README.md) or [Feishu Bot Messaging](https://github.com/eddiez529/multi-harness/blob/main/docs/skills/feishu-bot-messaging/README.md).
 
 ## My projects
 
@@ -36,4 +36,4 @@ I built these tools so I could revisit a stock research conclusion and test it a
 
 ## Archive
 
-- **[Work Charter for DeepSeek Harness](https://github.com/eddiez529/work-charter-dsh) · Inactive** — Adapted Work Charter 0.9.1 to native Teams in DeepSeek Harness `0.1.7-rc.2`. Development is paused; the source and pre-release remain public for reference ([v0.2.0-alpha.1](https://github.com/eddiez529/work-charter-dsh/releases/tag/v0.2.0-alpha.1)).
+- **[Work Charter for DeepSeek Harness](https://github.com/eddiez529/work-charter-dsh) · Inactive** — Adapted Work Charter 0.9.1 to native Teams in DeepSeek Harness `0.1.7-rc.2`. Development is paused. The source and pre-release remain public for reference ([v0.2.0-alpha.1](https://github.com/eddiez529/work-charter-dsh/releases/tag/v0.2.0-alpha.1)).

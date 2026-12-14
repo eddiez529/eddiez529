@@ -4,17 +4,17 @@
 
 我在一家大型能源企业负责战略规划、投资和产业研究，也用 AI 编程 Agent 开发和维护自己的长期项目。
 
-连续几周维护同一个代码库，并在 Codex、Claude Code、DeepSeek Harness 和 OpenCode 之间切换后，真正反复卡住我的主要是三件事：跨会话交接、让项目文档持续好用，以及 Windows 命令行边界问题。同一个模型在不同 Harness 下的表现有差异，我会按任务挑选组合；做架构设计时，有时会请不同的前沿模型独立评估同一套前后端方案，再对照它们发现的问题和建议。
+做投资分析，我习惯追问一个结论用了哪些假设，换个条件还能不能成立。用 Agent 写软件，我也常问类似的问题。今天改好的功能，明天按原来的方式再跑一遍，用户能拿到同样的结果吗？隔几周换一个会话，接手的人能知道当时为什么这样选吗？
 
-## Eddiez Skills
+## [Multi-Harness](https://github.com/eddiez529/multi-harness/blob/main/README.zh-CN.md)
 
-这些 Skill 来自下面几个项目。我常要在不同 Agent 之间分工，隔几周接着做同一个项目，也常要处理 Windows 命令行的细节，就把这几种做法整理了出来。
+我把自己在长期项目里用的协作方法、Skill 和分发工具放在了这个仓库。
 
-- **Work Charter**：让跨会话的计划、分工、审查和交付都有明确的负责人。
-- **Project Docs**：让下个会话找得到之前的决定、证据和下一步。
-- **Use PowerShell Safely**：帮 Agent 在 Windows 上运行和排查命令。
+举个例子。我要让程序每天自动生成一份报告，Agent 手工补出一份漂亮的样稿，很容易让我误以为工作已经做完。现在我会要求它从正常的定时入口跑起，核实用了哪些数据、通过了哪些检查，以及收件人究竟拿到了什么。
 
-[浏览 Eddiez Skills 合集](https://github.com/eddiez529/eddiez-skills/blob/main/README.zh-CN.md)
+我目前主要用 T3 Code 协调 Codex 和 Antigravity。小改动由一个 Agent 做完。碰到影响架构的分歧，我会让不同系列的模型先各自提出方案，再用同一个反例检验它们的判断。项目换人时，交接里要留住做过的决定、失败的尝试，以及还不能下结论的地方。
+
+可以从[一条完整的工作流](https://github.com/eddiez529/multi-harness/blob/main/docs/workflows/README.md)看起，也可以直接拿走需要的部分，例如[项目知识管理](https://github.com/eddiez529/multi-harness/blob/main/docs/skills/manage-project-docs/README.zh-CN.md)或[飞书机器人消息与互动](https://github.com/eddiez529/multi-harness/blob/main/docs/skills/feishu-bot-messaging/README.zh-CN.md)。
 
 ## 我的项目
 
