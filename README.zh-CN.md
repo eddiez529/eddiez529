@@ -10,9 +10,9 @@
 
 我用 T3 Code 协调 Codex、Antigravity、Claude Code、OpenCode 和 DeepSeek Harness（DSH）。几个项目共用的多 Agent 协作约定、模型选型策略和配置分发脚本，都放在这个仓库里。
 
-- **团队分工与交接**　[工作约定](https://github.com/eddiez529/eddiez-multi-harness-kit/blob/main/docs/skills/work-charter-t3/README.zh-CN.md)里会写清楚谁负责把各模块集成起来，按实际使用流程验收。换人时，尚未完成的验证和已经发出、还在等结果的请求，也要逐项交接。
-- **方案比选与独立审查**　遇到重要的技术取舍，我会让不同家族的模型在相同条件下各自提出方案。等实现稳定后，再由没有参与设计和实施的 Agent 独立审查。
-- **模型与额度调度**　不同角色用什么模型和推理档位，取决于任务要求、实际验证结果和可用额度。订阅条件变了，我只需在一处调整优先级，接入这套路由的项目下次派发时就会采用新策略。
+- **分工与交接**　查一项改动的来龙去脉时，我可以让几个 Agent 分头读代码、查文档、翻当时的讨论。负责人核对影响判断的原文，按实际使用流程验收。[工作约定](https://github.com/eddiez529/eddiez-multi-harness-kit/blob/main/docs/skills/work-charter-t3/README.zh-CN.md)里还要写清楚，换人时哪些事已经做完，哪些请求还在等结果。
+- **方案比选与独立审查**　路线还没定时，我会把同一个问题交给不同家族的模型，请它们各自设计。已有方案时，我更关心它们能找出哪些足以改变选择的反例。等实现稳定后，再由没有参与设计或实施的 Agent 独立审查。
+- **模型与额度调度**　我按任务要求和实际验证结果选模型。几个项目共用订阅时，可以让其中一个项目本周的新任务优先用 Gemini，到期后恢复原来的偏好。正在做的工作仍由原负责人收尾。
 - **项目重评与复盘**　各模块的测试都通过了，实际使用的流程却没有改善，我会先[重评技术路线](https://github.com/eddiez529/eddiez-multi-harness-kit/blob/main/docs/skills/project-reassessment/README.zh-CN.md)。同类问题反复出现时，再[回看当时的决策](https://github.com/eddiez529/eddiez-multi-harness-kit/blob/main/docs/skills/retrospective-and-rules/README.zh-CN.md)，判断该改代码、补充项目记录，还是调整共用的工作方法。
 - **多端配置管理**　共用的指令和 Skill 由同一份源码按实例组装。我可以先在一个环境里验证修改，再逐个更新其他环境，保留各自的配置和回退记录。
 
