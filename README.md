@@ -16,6 +16,7 @@ I use T3 Code to coordinate Codex, Antigravity, Claude Code, OpenCode, and DeepS
 - **Model selection and usage limits.** I choose models based on what a task requires and what I’ve verified each model can do. When several projects share a subscription, I can give Gemini priority for new work on one project for a week. The previous preference takes effect again when the week ends. Whoever started a task remains responsible for finishing it.
 - **Reassessment and retrospectives.** If every module passes its tests but the workflow has barely improved, I [revisit the technical approach](https://github.com/eddiez529/eddiez-multi-harness-kit/blob/main/docs/skills/project-reassessment/README.md). When a problem recurs, I [review the decisions we made](https://github.com/eddiez529/eddiez-multi-harness-kit/blob/main/docs/skills/retrospective-and-rules/README.md) to decide whether to fix the code, improve the project record, or change how we work across projects.
 - **Configuration management.** I assemble instructions and Skills for each environment from shared sources. I can test a change in one instance before rolling it out to the others, each with its own configuration and rollback history.
+- **Shared infrastructure.** When several projects use a service, I ask its owner to notify the affected teams and use a local script to check registered settings against change records. Even after every known project has switched, I still check whether an occasional backup or recovery job uses the old endpoint.
 
 ## Projects in development
 

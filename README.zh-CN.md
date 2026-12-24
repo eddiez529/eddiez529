@@ -16,6 +16,7 @@
 - **模型与额度调度**　我按任务要求和实际验证结果选模型。几个项目共用订阅时，可以让其中一个项目本周的新任务优先用 Gemini，到期后恢复原来的偏好。正在做的工作仍由原负责人收尾。
 - **项目重评与复盘**　各模块的测试都通过了，实际使用的流程却没有改善，我会先[重评技术路线](https://github.com/eddiez529/eddiez-multi-harness-kit/blob/main/docs/skills/project-reassessment/README.zh-CN.md)。同类问题反复出现时，再[回看当时的决策](https://github.com/eddiez529/eddiez-multi-harness-kit/blob/main/docs/skills/retrospective-and-rules/README.zh-CN.md)，判断该改代码、补充项目记录，还是调整共用的工作方法。
 - **多端配置管理**　共用的指令和 Skill 由同一份源码按实例组装。我可以先在一个环境里验证修改，再逐个更新其他环境，保留各自的配置和回退记录。
+- **共享设施交接**　多个项目共用一项服务时，我让维护者主动通知受影响的项目，也用本地脚本核对已登记的配置和回执。即使已知项目都改好了，还要看看低频使用的备份和恢复任务是否仍在用旧入口。
 
 ## 持续开发的项目
 
